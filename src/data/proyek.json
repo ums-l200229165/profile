@@ -1,0 +1,14 @@
+[
+  {
+    "nama": "Laravel News Portal",
+    "role": "Fullstack",
+    "tahun": 2023,
+    "deskripsi": "Portal berita berbasis Laravel untuk kebutuhan ATR/BPN."
+  },
+  {
+    "nama": "Codeverse (PKM)",
+    "role": "Lead Developer",
+    "tahun": 2022,
+    "deskripsi": "Platform edukasi pengantar pemrograman." 
+  }
+]

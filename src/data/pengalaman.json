@@ -1,0 +1,14 @@
+[
+  {
+    "judul": "Magang Frontend - Contoh",
+    "jenis": "Magang",
+    "tahun": 2022,
+    "keterangan": "Pengembangan antarmuka menggunakan React dan Tailwind."
+  },
+  {
+    "judul": "Relawan Pendidikan",
+    "jenis": "Relawan",
+    "tahun": 2021,
+    "keterangan": "Pelatihan dan fasilitasi kegiatan kepemudaan."
+  }
+]
